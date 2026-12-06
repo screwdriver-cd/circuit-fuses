@@ -1,6 +1,6 @@
 {
   "name": "circuit-fuses",
-  "version": "6.0.0",
+  "version": "6.0.2",
   "description": "Wrapper around node-circuitbreaker to define a callback interface",
   "main": "index.js",
   "scripts": {
@@ -48,7 +48,7 @@
     "sinon": "^15.0.0"
   },
   "dependencies": {
-    "screwdriver-retry-function": "^1.0.0",
+    "screwdriver-retry-function": "^1.0.1",
     "screwdriver-logger": "^3.0.0",
     "screwdriver-node-circuitbreaker": "^3.0.0"
   }
